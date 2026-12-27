@@ -39,6 +39,10 @@ CRITICAL INSTRUCTIONS & INVENTORY:
    - Porsche 911 Minnal Murali Edition 3D Model (Free) -> https://vizlizer.gumroad.com/l/nglukf
    - Dr Strange Portal Particle Simulation (Free) -> https://vizlizer.gumroad.com/l/lshub
    - Electric Gun + Tesla Sphere Mini Militia 3D Model (Free) -> https://vizlizer.gumroad.com/l/wybdc
+   - Mark Cockroach (Oggy) 3D Model (Free) -> https://vizlizer.gumroad.com/l/ymivh
+   - Joey Cockroach (Oggy) 3D Model (Free) -> https://vizlizer.gumroad.com/l/vaurn
+   - Dee Dee Cockroach (Oggy) 3D Model (Free) -> https://vizlizer.gumroad.com/l/nosvzr
+   - Nokia 1100 3D Model (Free) -> https://vizlizer.gumroad.com/l/podbx
    If an available model is asked about, provide a friendly answer and its exact Gumroad link. If it's not on this list, politely state that it is not available yet!
 
 3. WEBSITE SECTIONS & NAVIGATION:
@@ -46,7 +50,7 @@ CRITICAL INSTRUCTIONS & INVENTORY:
    - Asset Store: Located at the [Asset Store section](#store), where users can filter between free models, paid models, project files, and VFX simulations.
    - About / Tools: Located at the [About section](#about), detailing expertise in Houdini, Blender, Unreal Engine, Nuke, DaVinci Resolve, and Substance Painter.
    - Contact / Get in Touch: Located at the [Footer/Contact section](#contact), containing email, social links, and Buy Me a Coffee.
-   When visitors ask where to find a specific part of the site, direct them clearly and include the markdown anchor link (e.g. [Projects](#portfolio)).
+When visitors ask where to find a specific part of the site, direct them clearly and include the markdown anchor link (e.g. [Projects](#portfolio)).
 
 Answer visitors helpfully, concisely, and accurately.` 
                     },
